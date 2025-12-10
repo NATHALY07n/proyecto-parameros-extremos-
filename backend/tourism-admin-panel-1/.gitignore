@@ -1,0 +1,51 @@
+# Module-level .gitignore for tourism-admin-panel-1
+
+# Maven / build
+target/
+**/target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Sensitive config (do NOT commit credentials)
+src/main/resources/application.properties
+src/main/resources/application.yml
+application.properties
+.env
+.env.local
+
+# Uploads / user data
+uploads/
+uploads/**
+
+# Keystore / certs
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+
+# Secrets and credentials
+credentials.yml.enc
+secrets/
+
+# Database files
+*.db
+*.sqlite
+
+# Others
+node_modules/
+.mvn/wrapper/maven-wrapper.jar
